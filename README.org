@@ -4,7 +4,7 @@ Containers Library for Common Lisp
 
 |---------+-------------------------------------------------|
 | source  | git:https://github.com/gwkkwg/cl-containers.git |
-| commit  | 5f87798                                         |
+| commit  | df5af8e                                         |
 | systems | cl-containers                                   |
 |---------+-------------------------------------------------|
   
